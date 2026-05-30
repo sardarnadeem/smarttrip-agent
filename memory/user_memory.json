@@ -1,0 +1,19 @@
+{
+  "food_preference": "halal food",
+  "travel_style": "budget",
+  "preferred_transport": "public transport",
+  "interests": [
+    "museums",
+    "food",
+    "sightseeing"
+  ],
+  "avoid": [
+    "None mentioned, but it can be inferred that the user might avoid non-halal food and luxury hotels.",
+    "None"
+  ],
+  "previous_destinations": [
+    "Paris",
+    "Islamabad",
+    "Rome"
+  ]
+}
